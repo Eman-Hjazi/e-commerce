@@ -8,6 +8,7 @@ use Illuminate\Support\Facades\Date;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\ServiceProvider;
 use Illuminate\Validation\Rules\Password;
+use Illuminate\Support\Facades\Blade;
 
 class AppServiceProvider extends ServiceProvider
 {
@@ -24,6 +25,9 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
+		Blade::anonymousComponentNamespace('layouts', 'layouts');
+
+
 		// Model::ungurad();
         $this->configureDefaults();
     }
