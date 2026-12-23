@@ -102,7 +102,7 @@ class ProductForm
 											->numeric()
 											->minValue(0)
 											->step(0.01)
-											->helperText('cost from supplier (for profit calculations')
+											->helperText('cost from supplier (for profit calculations)')
 											->prefix('$'),
 									])->columns(2),
 								Section::make('Inventory')
@@ -138,7 +138,7 @@ class ProductForm
 											->label('Weight(Kg)')
 											->numeric()
 											->minValue(0)
-											->helperText('Used for shipping calcuations')
+											->helperText('Used for shipping calculations')
 											->default(null),
 
 
@@ -185,7 +185,7 @@ class ProductForm
 								->live()
 									->required(),
 								Section::make('Product Variants')
-									->description('Add variants like different sizez or colors ')
+									->description('Add variants like different sizes or colors')
 									->schema(
 										[
 											Repeater::make('variants')
@@ -275,7 +275,7 @@ class ProductForm
 						Tab::make('SEO')
 							->icon(Heroicon::MagnifyingGlass)
 							->schema([
-								Section::make('Search Engine Optimaztion')
+								Section::make('Search Engine Optimization')
 									->schema([
 										TextInput::make('meta_title'),
 										Textarea::make('meta_description')
